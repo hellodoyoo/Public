@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>formyself</title>
+<style>
+  :root{
+    --g900:#14532d; --g800:#166534; --g700:#15803d; --g600:#16a34a;
+    --g500:#22c55e; --g300:#86efac; --g100:#dcfce7; --g50:#f0fdf4;
+    --ink:#1f2937; --muted:#6b7280; --line:#e5e7eb;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
+  body{
+    margin:0;
+    min-height:100vh;
+    padding:clamp(28px,6vw,56px) clamp(14px,4vw,24px) clamp(40px,9vw,64px);
+    background:linear-gradient(160deg,#f0fdf4 0%,#ffffff 48%,#f7fee7 100%);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+    color:var(--ink);
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+  .head{text-align:center;margin-bottom:clamp(22px,5vw,34px);}
+  .head .tag{
+    display:inline-block;background:var(--g100);color:var(--g800);
+    font-size:clamp(12px,3.2vw,13px);font-weight:600;
+    padding:5px 14px;border-radius:999px;margin-bottom:10px;
+  }
+  h1{margin:0 0 8px;font-size:clamp(24px,6.4vw,32px);color:var(--g900);letter-spacing:-.5px;}
+  .head p{margin:0;color:var(--muted);font-size:clamp(12.5px,3.3vw,14px);line-height:1.6;}
+  .list{display:flex;flex-direction:column;gap:clamp(12px,2.6vw,16px);}
+  .card{
+    display:flex;align-items:center;gap:clamp(12px,3.4vw,18px);
+    background:#fff;border:1px solid var(--line);border-radius:clamp(14px,4vw,18px);
+    padding:clamp(14px,4vw,20px) clamp(14px,4vw,22px);
+    box-shadow:0 10px 30px rgba(22,101,52,.07);
+    text-decoration:none;color:inherit;
+    transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+  }
+  .card:hover,.card:focus-visible{
+    transform:translateY(-2px);
+    box-shadow:0 16px 38px rgba(22,101,52,.13);
+    border-color:var(--g300);
+    outline:none;
+  }
+  .icon{
+    flex:0 0 auto;width:clamp(42px,11vw,50px);height:clamp(42px,11vw,50px);
+    border-radius:clamp(12px,3.2vw,14px);
+    display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(145deg,var(--g100),var(--g50));
+    color:var(--g700);
+  }
+  .icon svg{width:54%;height:54%;}
+  .body{min-width:0;flex:1;}
+  .body h2{margin:0 0 4px;font-size:clamp(15px,4vw,17px);color:var(--g900);font-weight:700;}
+  .body p{margin:0;font-size:clamp(12px,3.1vw,13px);color:var(--muted);line-height:1.5;}
+  .arrow{flex:0 0 auto;color:var(--g600);font-size:clamp(18px,5vw,22px);line-height:1;transition:transform .18s ease;}
+  .card:hover .arrow{transform:translateX(4px);}
+  .foot{
+    margin-top:clamp(26px,6vw,40px);text-align:center;
+    color:#9ca3af;font-size:clamp(11px,2.9vw,12px);line-height:1.8;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="head">
+      <span class="tag">个人页面合集</span>
+      <h1>formyself</h1>
+      <p>点开下面任意一张卡片即可查看对应页面</p>
+    </div>
+
+    <div class="list">
+      <!-- 新增网页：把新页面放到本仓库的一个独立子目录（如 /my-page/index.html），
+           然后在下面复制一份 <a class="card"> 改掉 href 和文字即可，不影响其它页面。 -->
+      <a class="card" href="weight/">
+        <span class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 12h4l3-7 4 14 3-7h4"/>
+          </svg>
+        </span>
+        <span class="body">
+          <h2>体重记录</h2>
+          <p>12.15 – 12.21 · 两人体重趋势图与数据明细</p>
+        </span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+    </div>
+
+    <div class="foot">
+      Powered by GitHub Pages · 持续更新
+    </div>
+  </div>
+</body>
+</html>
